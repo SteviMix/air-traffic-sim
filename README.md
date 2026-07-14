@@ -42,7 +42,8 @@ The design keeps a one-way dependency: `gui` and `simulation` depend on `model`,
 
 ## Running
 
-Open the project in IntelliJ IDEA (or CLion) and run the `main` method in `gui.MainWindow`.
+The project uses only Java and AWT — no build tool or external libraries — so it can be opened in any Java IDE 
+(IntelliJ IDEA, Eclipse, etc.). Run the `main` method in `gui.MainWindow`.
 
 ## Test data
 
